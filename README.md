@@ -17,7 +17,7 @@ The project uses a Python-based framework, provided by the teachers, which allow
 
 The assignment focused on developing strategies for the following games:
 
-- **Connect Four:** Implement a strategy capable of evaluating possible moves and anticipating the opponent's actions.
+- **Connect 4:** Implement a strategy capable of evaluating possible moves and anticipating the opponent's actions.
 - **Limit Texas Hold'em Poker:** Develop a decision-making strategy for selecting actions during a poker game.
 - **Minesweeper:** Implement a strategy to analyse possible moves and select the most favourable action.
 
